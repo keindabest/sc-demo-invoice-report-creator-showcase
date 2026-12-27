@@ -107,6 +107,8 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 
 ## Author
 
-Daniel Kein
+Daniel Kein, General Counsel, founder of [Sanscript](https://sanscri.pt/), a legal solutions bureau.
 
-https://www.linkedin.com/in/daniel-kein/
+- This demo on the author's site: [Invoice & Report Creator, Demo E-02](https://sanscri.pt/proof#exec-02).
+- Similar builds: [legal engineering and document automation](https://sanscri.pt/legal-engineering)
+- LinkedIn: https://www.linkedin.com/in/daniel-kein/
